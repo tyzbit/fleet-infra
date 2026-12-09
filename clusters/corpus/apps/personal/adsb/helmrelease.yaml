@@ -210,8 +210,7 @@ spec:
           adsb3d:
             image:
               repository: ghcr.io/hook-365/adsb-3d
-              # only `latest` available
-              tag: latest@sha256:6aefc180d5d8ac397c7bc37299248e2df75de52650213b059b432a133ae98701
+              tag: 0.16.0
             env:
               TZ: Etc/UTC
               ENABLE_ACARS: "true"
@@ -248,7 +247,7 @@ spec:
           adsb3dtrack:
             image:
               repository: ghcr.io/hook-365/adsb-track-service
-              tag: latest@sha256:3c1006362426404af98233c55cd9ee6eeb3d0cb89e3f868ac4e65c9a14f6f8bc
+              tag: 0.16.0
             env:
               TZ: Etc/UTC
               FEEDER_URL: http://adsb-ultrafeeder
@@ -279,7 +278,7 @@ spec:
           adsb3dacars:
             image:
               repository: ghcr.io/hook-365/adsb-acars-service
-              tag: latest@sha256:fc5d278b99665729cb76a20ba8b59c63f47ead3dcf28b9832930c46d1b06ef61
+              tag: 0.16.0
             env:
               TZ: Etc/UTC
               ACARS_HOST: acars-acarshub
@@ -311,7 +310,7 @@ spec:
           adsb3dweather:
             image:
               repository: ghcr.io/hook-365/adsb-weather-service
-              tag: latest@sha256:0348cbb0e814128813996a1a4fbdc32530a3da3da0cc4daa120a17ddc8b16606
+              tag: 0.16.0
             env:
               TZ: Etc/UTC
               LATITUDE: "36.884018"
