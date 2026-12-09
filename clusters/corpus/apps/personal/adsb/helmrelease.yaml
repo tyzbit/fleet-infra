@@ -225,6 +225,7 @@ spec:
               LATITUDE: "36.884018"
               LONGITUDE: "-76.204160"
               ROUTE_API_CONTACT: ${personal_email}
+              JUMPSEAT_API_KEY: ${jumpseat_api_key}
               ENABLE_WEATHER3D: "true"
             probes:
               liveness:
@@ -317,15 +318,8 @@ spec:
               LONGITUDE: "-76.204160"
               ROUTE_API_CONTACT: ${personal_email}
               WEATHER_FIELDS: >-
-                echotop18,
-                echotop30,
-                freezing,
-                bbtop,
-                bbbottom,
-                preciprate,
-                preciptype,
-                mesh,
-                lightning
+                echotop18, echotop30, freezing, bbtop, bbbottom, preciprate,
+                preciptype, mesh, lightning
             probes:
               liveness:
                 enabled: true
@@ -339,7 +333,6 @@ spec:
                 memory: 1Gi
               limits:
                 memory: 1Gi
-
 
       adsb3ddb:
         type: statefulset
@@ -548,7 +541,6 @@ spec:
           - hosts:
               - *host
             secretName: *host
-
 
       oauth:
         className: nginx
