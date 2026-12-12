@@ -210,7 +210,7 @@ spec:
           adsb3d:
             image:
               repository: ghcr.io/hook-365/adsb-3d
-              tag: 0.16.0
+              tag: 0.16.1
             env:
               TZ: Etc/UTC
               ENABLE_ACARS: "true"
