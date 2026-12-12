@@ -247,7 +247,7 @@ spec:
           adsb3dtrack:
             image:
               repository: ghcr.io/hook-365/adsb-track-service
-              tag: 0.16.0
+              tag: 0.16.1
             env:
               TZ: Etc/UTC
               FEEDER_URL: http://adsb-ultrafeeder
