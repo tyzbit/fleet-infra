@@ -28,7 +28,7 @@ spec:
           *app :
             image:
               repository: linuxserver/jackett
-              tag: "0.25.118"
+              tag: "0.25.143"
             env:
               PUID: "568"
               PGID: "568"
