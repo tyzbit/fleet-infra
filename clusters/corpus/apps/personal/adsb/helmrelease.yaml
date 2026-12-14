@@ -90,7 +90,7 @@ spec:
               # UUID: "568"
               READSB_DEVICE_TYPE: rtlsdr
               ENABLE_978: "yes"
-              URL_978: http://adsb-dump978/skyaware978
+              # URL_978: http://adsb-dump978/skyaware978
               # READSB_RTLSDR_DEVICE: 1000001 # Serial number of device
               # DEVICE: "30275839"
               # DEVICE: "stx:1090:0" # Nano SDR
