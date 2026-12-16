@@ -169,7 +169,7 @@ spec:
               LAT: "36.884018"
               LON: "-76.204160"
               DUMP978_DEVICE_TYPE: rtlsdr
-              DUMP978_RTLSDR_DEVICE: "stx:1090:0"
+              DUMP978_RTLSDR_DEVICE: "stx:978:0"
               # DUMP978_RTLSDR_DEVICE: "30275839" # Original Nooelect SDR
               # DUMP978_RTLSDR_DEVICE: "stx:1090:0" # Nooelec Nano SDR
               # DUMP978_SDR_GAIN: autogain
