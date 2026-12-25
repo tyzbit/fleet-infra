@@ -62,9 +62,9 @@ spec:
       config:
         existingClaim: plex-config-longhorn-plex
       transcode:
-        type: hostPath
-        hostPathType: DirectoryOrCreate
-        hostPath: /dev/shm/transcode
+        type: emptyDir
+        medium: Memory
+        sizeLimit: 4Gi
       dri:
         type: hostPath
         hostPath: /dev/dri
