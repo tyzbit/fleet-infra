@@ -3,7 +3,7 @@
 apiVersion: helm.toolkit.fluxcd.io/v2
 kind: HelmRelease
 metadata:
-  name: &app overseerr
+  name: &app seerr
   namespace: flux-system
 spec:
   releaseName: *app
@@ -33,8 +33,8 @@ spec:
         containers:
           *app :
             image:
-              repository: ghcr.io/sct/overseerr
-              tag: "1.35.0"
+              repository: ghcr.io/seerr-team/seerr
+              tag: "3.5.2"
             resources:
               requests:
                 cpu: 10m
