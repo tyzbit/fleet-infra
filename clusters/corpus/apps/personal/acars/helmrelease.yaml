@@ -285,7 +285,7 @@ spec:
                 enabled: true
                 spec:
                   initialDelaySeconds: 45
-                port: 15550
+                port: 80
               liveness:
                 enabled: true
                 port: 15550
