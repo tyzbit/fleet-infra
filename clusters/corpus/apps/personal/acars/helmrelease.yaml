@@ -273,8 +273,8 @@ spec:
               TZ: Etc/UTC
               ENABLE_ADSB: "true"
               ADSB_URL: http://adsb-ultrafeeder/data/aircraft.json
-              # ACARS_CONNECTIONS: tcp://acars_processor:15550
-              # VDLM2_CONNECTIONS: tcp://acars_processor:15555
+              ACARS_CONNECTIONS: tcp://acars_processor:5550
+              VDLM2_CONNECTIONS: tcp://acars_processor:5555
               ADSB_LAT: ${my_latitude}
               ADSB_LON: ${my_longitude}
               ENABLE_ACARS: external
