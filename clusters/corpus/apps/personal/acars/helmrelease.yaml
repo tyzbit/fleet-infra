@@ -281,6 +281,11 @@ spec:
               ENABLE_VDLM: external
               QUIET_MESSAGES: "false" # This logs the messages themselves
             probes:
+              startup:
+                enabled: true
+                spec:
+                  initialDelaySeconds: 45
+                port: 15550
               liveness:
                 enabled: true
                 port: 15550
