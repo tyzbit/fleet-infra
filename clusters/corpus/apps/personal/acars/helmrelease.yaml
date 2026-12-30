@@ -268,7 +268,7 @@ spec:
             image:
               repository: ghcr.io/sdr-enthusiasts/docker-acarshub
               # tag: v4-latest-build-68
-              tag: v3.8.0Build1379_nohealthcheck
+              tag: v4-latest-build-83
             env:
               TZ: Etc/UTC
               ENABLE_ADSB: "true"
