@@ -280,10 +280,10 @@ spec:
               ENABLE_ACARS: external
               ENABLE_VDLM: external
               QUIET_MESSAGES: "false" # This logs the messages themselves
-            probes:
-              liveness:
-                enabled: true
-                port: 5550
+            # probes:
+            #   liveness:
+            #     enabled: true
+            #     port: 5550
             resources:
               requests:
                 cpu: 10m
